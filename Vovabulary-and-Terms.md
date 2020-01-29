@@ -37,11 +37,17 @@
 
 ### REST/RESTful
 `Representational State Transfer: 表现层状态转移`
++ get: 获取-查
++ post: 新建-增
++ put: 更新-改
++ delete: 删除-删
 
 ### Separation of Concerns：关注点分离
 
 ### Linked List: 链表-有序集合，类似数组的数据结构。但数组是存储于连续的内存空间，，而链表中的元素在内存分配上是相互独立的，元素与元素之间是通过指针或者引用连接起来的
 ### Hash Table: 散列表，是根据(Key value)而直接进行访问的数据结构
+
+
 
 
 
